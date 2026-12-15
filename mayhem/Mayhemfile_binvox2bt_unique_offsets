@@ -1,0 +1,9 @@
+project: savantenvs/octomap
+target: binvox2bt-unique-offsets
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/binvox2bt-unique-offsets/testsuite
+cmds:
+  - cmd: /mayhem/binvox2bt_unique_offsets --mark-free -o out.bt @@
+    afl: true
+    timeout: 10
