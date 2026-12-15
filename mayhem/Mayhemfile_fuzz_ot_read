@@ -1,0 +1,9 @@
+project: savantenvs/octomap
+target: fuzz-ot-read
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ot-read/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ot_read
+    libfuzzer: true
+    timeout: 5

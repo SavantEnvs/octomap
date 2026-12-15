@@ -1,0 +1,9 @@
+project: savantenvs/octomap
+target: fuzz-scanlog-ascii
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-scanlog-ascii/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_scanlog_ascii
+    libfuzzer: true
+    timeout: 5
